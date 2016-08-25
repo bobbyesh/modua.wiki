@@ -1,6 +1,4 @@
-Here's the current landing site we're working with.  The images are creative commons, the template I'm basing it off of is also available under the creative commons license (which requires "appropriate attribution" to the original author, this case)
-
-
+Here's the current landing site we're working with.
 
 This is the first page you'll see.
 ![](http://i64.tinypic.com/2q21ctd.png)
